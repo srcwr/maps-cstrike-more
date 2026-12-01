@@ -1,0 +1,11 @@
+filename,size,compressed
+materials/logotip/logo_pro.vmt,96,96
+materials/logotip/logo_pro.vtf,349760,349760
+materials/logotip/mz.vmt,90,90
+materials/logotip/mz.vtf,349760,349760
+materials/maps/zm_lila_panic_173_lit/cubemapdefault.hdr.vtf,76528,76528
+materials/maps/zm_lila_panic_173_lit/cubemapdefault.vtf,9832,9832
+materials/maps/zm_lila_panic_173_lit/dev/dev_water2_depth_172.vmt,102,102
+materials/overviews/zm_lila_panic_173_lit.vmt,155,155
+materials/overviews/zm_lila_panic_173_lit.vtf,1398336,1398336
+resource/overviews/zm_lila_panic_173_lit.txt,273,273
